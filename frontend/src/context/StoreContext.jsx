@@ -6,7 +6,7 @@ export const StoreContext = createContext(null);
 
 const StoreContextProvider = (props) => {
   const [cartItems, setCartItems] = useState({});
-  const url = "https://food-delivery-backend-5b6g.onrender.com";
+  const url = "http://23.20.223.254:4000";
   const [token, setToken] = useState("");
   const [food_list, setFoodList] = useState([]);
 
